@@ -1,0 +1,276 @@
+.card {
+    width: min(820px, 100%);
+    margin: 0 auto;
+    background: #fff;
+}
+
+/* -------------------------
+   Top banner related stuff
+-------------------------- */
+.banner {
+    background: #ffffff;
+}
+
+.bannerInner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 22px 28px 0 12px;
+    background: #f7f3ef;
+    border-radius: 0.5rem 5rem 0 0;
+    margin-top: 90px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-width: 0;
+}
+
+.logoWrap {
+    width: 54px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+}
+
+.logoPlaceholder {
+    width: 54px;
+    height: 54px;
+    border: 2px solid #111;
+    border-radius: 10px;
+}
+
+.brandName {
+    font-size: 56px;
+    line-height: 1;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+    color: #111;
+    white-space: nowrap;
+}
+
+.portraitWrap {
+    width: 282px;
+    height: 300px;
+    display: grid;
+    place-items: end;
+    margin-top: -89px;
+}
+
+.portrait {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.portraitPlaceholder {
+    width: 100%;
+    height: 100%;
+    border: 2px dashed #bbb;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.rule {
+    height: 6px;
+    background: #111;
+}
+
+/* -------------------------
+   Info section stuff
+-------------------------- */
+.info {
+    padding: 18px 28px 14px;
+}
+
+.infoGrid {
+    display: grid;
+    grid-template-columns: 1fr 2px 1fr;
+    gap: 28px;
+    align-items: start;
+    padding: 12px 0 22px;
+}
+
+.leftCol {
+    display: grid;
+    gap: 28px;
+    padding-top: 6px;
+}
+
+.rightCol {
+    display: grid;
+    gap: 8px;
+    padding-top: 6px;
+    text-align: left;
+}
+
+.vDivider {
+    width: 2px;
+    height: 100%;
+    background: #222;
+    opacity: 0.35;
+    justify-self: center;
+}
+
+.infoBlock {
+    display: grid;
+    gap: 6px;
+    text-align: left;
+}
+
+.label {
+    font-size: 22px;
+    color: #111;
+    font-weight: 500;
+}
+
+.value {
+    font-size: 34px;
+    color: #111;
+    font-weight: 800;
+    line-height: 24px;
+}
+
+.sectionTitle {
+    font-size: 22px;
+    font-weight: 500;
+    color: #111;
+    margin-top: 2px;
+}
+
+.subline {
+    font-size: 14px;
+    color: #111;
+    margin-top: 2px;
+}
+
+.bullets {
+    margin: 6px 0 0;
+    padding-left: 18px;
+    color: #111;
+    font-size: 14px;
+    list-style: none;
+}
+
+.bullets li {
+    margin: 6px 0;
+    font-weight: 700;
+}
+
+.spacer {
+    height: 16px;
+}
+
+.link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #111;
+    text-decoration: underline;
+}
+
+.external {
+    font-size: 14px;
+    transform: translateY(-1px);
+}
+
+/* -------------------------
+   Favorite place related - I need to come back to generify later
+-------------------------- */
+.favoritePlace {
+    padding: 0 0 24px;
+    min-height: 30vh;
+    position: relative;
+}
+
+.favoritePlaceHeader {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 18px;
+    padding: 16px 28px 10px;
+    background: #0a4f87;
+}
+
+.favoritePlaceTitle {
+    color: #fff;
+    font-size: 32px;
+    font-weight: 800;
+    position: absolute;
+    top: 8px;
+    left: 8px;
+}
+
+.favoritePlaceDivider {
+    height: 48px;
+    width: 2px;
+    background: rgba(255, 255, 255, 0.55);
+    justify-self: start;
+}
+
+.photoFrame {
+    border-top: 6px solid #111;
+    background: #fff;
+    height: 30vh;
+}
+
+.placeImage {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+}
+
+.placePlaceholder {
+    height: 360px;
+    display: grid;
+    place-items: center;
+    color: #666;
+    font-weight: 700;
+    border-top: 1px solid #eee;
+}
+
+/* -------------------------
+   Responsive stuff
+-------------------------- */
+@media (max-width: 760px) {
+    .bannerInner {
+        flex-direction: column;
+        align-items: flex-start;
+        border-bottom-left-radius: 28px;
+        border-bottom-right-radius: 28px;
+    }
+
+    .brandName {
+        font-size: 44px;
+    }
+
+    .portraitWrap {
+        width: 100%;
+        height: 240px;
+    }
+
+    .infoGrid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .vDivider {
+        display: none;
+    }
+
+    .value {
+        font-size: 28px;
+    }
+
+    .placeImage,
+    .placePlaceholder {
+        height: 260px;
+    }
+}

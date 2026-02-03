@@ -1,6 +1,11 @@
-# Getting Started with Create React App
+# Heru Rubin - Assignment ONE
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+
+## Ackowledgements
+the src/components/ProgressiveImage.js file is based on a component I made for a previous project
+
+the logo I had previously created for my portfolio site
 
 ## Available Scripts
 

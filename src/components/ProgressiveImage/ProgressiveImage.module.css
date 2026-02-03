@@ -1,0 +1,57 @@
+.wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Base image styles */
+.image {
+    position: absolute;
+    inset: 0;
+    width: inherit;
+    height: inherit;
+    object-fit: cover;
+    transition: opacity 400ms ease;
+}
+
+/* Low-res image */
+.placeholder {
+    filter: blur(18px);
+    transform: scale(1.05); /* avoids edge blur artifacts */
+    opacity: 1;
+}
+
+/* Full-res image */
+.full {
+    opacity: 0;
+}
+
+/* State toggles */
+.visible {
+    opacity: 1;
+}
+
+.hidden {
+    opacity: 0;
+}
+
+.failed {
+    opacity: 0;
+}
+
+.fallback {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    color: #333;
+    background: repeating-linear-gradient(
+            45deg,
+            #f2f2f2,
+            #f2f2f2 10px,
+            #e9e9e9 10px,
+            #e9e9e9 20px
+    );
+}
