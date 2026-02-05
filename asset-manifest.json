@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/HeruRubinKDRP/SinglePage-assignment1/static/css/main.454212e2.css",
+    "main.js": "/HeruRubinKDRP/SinglePage-assignment1/static/js/main.0a7b6d0b.js",
+    "static/js/453.0a94953d.chunk.js": "/HeruRubinKDRP/SinglePage-assignment1/static/js/453.0a94953d.chunk.js",
+    "index.html": "/HeruRubinKDRP/SinglePage-assignment1/index.html",
+    "main.454212e2.css.map": "/HeruRubinKDRP/SinglePage-assignment1/static/css/main.454212e2.css.map",
+    "main.0a7b6d0b.js.map": "/HeruRubinKDRP/SinglePage-assignment1/static/js/main.0a7b6d0b.js.map",
+    "453.0a94953d.chunk.js.map": "/HeruRubinKDRP/SinglePage-assignment1/static/js/453.0a94953d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.454212e2.css",
+    "static/js/main.0a7b6d0b.js"
+  ]
+}
